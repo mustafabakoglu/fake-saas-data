@@ -1,0 +1,36 @@
+{
+  "name": "fake-saas-data",
+  "version": "1.0.0",
+  "description": "Generate realistic SaaS demo data for dashboards, CRM apps, and analytics prototypes",
+  "type": "module",
+  "main": "bin/cli.js",
+  "bin": {
+    "fake-saas-data": "./bin/cli.js"
+  },
+  "scripts": {
+    "check": "node bin/cli.js --help"
+  },
+  "keywords": [
+    "fake-data",
+    "saas",
+    "mock-data",
+    "json-generator",
+    "dashboard",
+    "crm",
+    "analytics",
+    "developer-tools"
+  ],
+  "author": "mustafabakoglu",
+  "license": "MIT",
+  "homepage": "https://github.com/mustafabakoglu/fake-saas-data#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mustafabakoglu/fake-saas-data.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mustafabakoglu/fake-saas-data/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
